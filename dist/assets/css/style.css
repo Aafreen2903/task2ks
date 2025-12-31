@@ -1,0 +1,23 @@
+
+ body{
+            background-image: url("/src/assets/images/cofffeee.jpg");
+            background-repeat: no-repeat;
+            background-size:cover; 
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            margin: 0;
+             display: flex;
+            flex-direction: column;           
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .navbar {
+      position: relative;
+      z-index: 3000;
+      }
+
+    main {
+      flex-grow: 1;
+    }

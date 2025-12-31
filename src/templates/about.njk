@@ -1,0 +1,71 @@
+{% extends "layout.njk" %}
+{% set title = "brewandbean" %}
+{% set bg = "bg.jpg" %}
+
+{% block content %}
+<div class="container my-5">
+  <h1 class="text-center mb-4" style="color: brown; font-family: cursive;">About Brew & Bean</h1>
+  <p class="text-center" style="color: rgb(188, 59, 59);">
+    Brew & Bean is a cozy cafe dedicated to serving freshly brewed coffee,
+    delicious snacks, and warm moments. We believe a cup of coffee can make
+    your day better.
+  </p>
+</div>
+
+<div class="container my-5">
+  <h2 class="text-center mb-4" style="color: black;">Our Services</h2>
+
+  <div id="servicesCarousel" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#servicesCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <div class="card text-center p-5" style="background-color: rgb(154, 81, 81); color: white;">
+          <h3>☕ Fresh Coffee</h3>
+          <p>Brewed from premium beans for perfect taste.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="card text-center p-5" style="background-color: rgb(154, 81, 81); color: white;">
+          <h3>🍰 Hot Snacks</h3>
+          <p>Delicious snacks that pair perfectly with coffee.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="card text-center p-5" style="background-color: rgb(154, 81, 81); color: white;">
+          <h3>🚚 Fast Delivery</h3>
+          <p>Fresh, quick, and reliable doorstep service.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+
+<div class="container my-5 p-4 rounded" style="background-color: rgb(154, 81, 81);">
+  <h2 class="text-center mb-3">Why Choose Brew & Bean?</h2>
+  <ul>
+    <li>Freshly brewed premium coffee</li>
+    <li>Friendly and quick service</li>
+    <li>Affordable prices</li>
+    <li>Comfortable ambience</li>
+  </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,16 @@
+{
+  "name": "internship-task-2-brew-and-bean",
+  "version": "1.0.0",
+  "description": "Internship Task 2 - Brew & Bean using Nunjucks and Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node src/render.js"
+  },
+  "dependencies": {
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
